@@ -1,0 +1,90 @@
+month,section,row,canine_adult,canine_puppy,canine_unknown,feline_adult,feline_kitten,feline_unknown,all_animals
+1,begin,Beginning Animal Counts,,,,,,,672
+1,intake,TOTAL,,,,,,,697
+1,live,TOTAL,,,,,,,668
+1,nonlive,TOTAL,,,,,,,103
+1,total,TOTAL OUTCOMES,,,,,,,771
+1,ending,Ending Animal Counts,,,,,,,598
+1,rate,Live Release Rate,,,,,,,88%
+1,rate,Noses in Noses Out,,,,,,,88%
+2,begin,Beginning Animal Counts,,,,,,,797
+2,intake,TOTAL,,,,,,,652
+2,live,TOTAL,,,,,,,684
+2,nonlive,TOTAL,,,,,,,104
+2,total,TOTAL OUTCOMES,,,,,,,788
+2,ending,Ending Animal Counts,,,,,,,677
+2,rate,Live Release Rate,,,,,,,90%
+2,rate,Noses in Noses Out,,,,,,,89%
+3,begin,Beginning Animal Counts,,,,,,,645
+3,intake,TOTAL,,,,,,,772
+3,live,TOTAL,,,,,,,713
+3,nonlive,TOTAL,,,,,,,119
+3,total,TOTAL OUTCOMES,,,,,,,832
+3,ending,Ending Animal Counts,,,,,,,585
+3,rate,Live Release Rate,,,,,,,88%
+3,rate,Noses in Noses Out,,,,,,,86%
+4,begin,Beginning Animal Counts,,,,,,,574
+4,intake,TOTAL,,,,,,,768
+4,live,TOTAL,,,,,,,572
+4,nonlive,TOTAL,,,,,,,90
+4,total,TOTAL OUTCOMES,,,,,,,662
+4,ending,Ending Animal Counts,,,,,,,680
+4,rate,Live Release Rate,,,,,,,89%
+4,rate,Noses in Noses Out,,,,,,,86%
+5,begin,Beginning Animal Counts,,,,,,,667
+5,intake,TOTAL,,,,,,,1065
+5,live,TOTAL,,,,,,,647
+5,nonlive,TOTAL,,,,,,,141
+5,total,TOTAL OUTCOMES,,,,,,,788
+5,ending,Ending Animal Counts,,,,,,,944
+5,rate,Live Release Rate,,,,,,,86%
+5,rate,Noses in Noses Out,,,,,,,82%
+6,begin,Beginning Animal Counts,,,,,,,942
+6,intake,TOTAL,,,,,,,1098
+6,live,TOTAL,,,,,,,844
+6,nonlive,TOTAL,,,,,,,198
+6,total,TOTAL OUTCOMES,,,,,,,1042
+6,ending,Ending Animal Counts,,,,,,,998
+6,rate,Live Release Rate,,,,,,,85%
+7,begin,Beginning Animal Counts,,,,,,,1000
+7,intake,TOTAL,,,,,,,1079
+7,live,TOTAL,,,,,,,774
+7,nonlive,TOTAL,,,,,,,188
+7,total,TOTAL OUTCOMES,,,,,,,962
+7,ending,Ending Animal Counts,,,,,,,1117
+7,rate,Live Release Rate,,,,,,,86%
+8,begin,Beginning Animal Counts,,,,,,,1116
+8,intake,TOTAL,,,,,,,1125
+8,live,TOTAL,,,,,,,878
+8,nonlive,TOTAL,,,,,,,221
+8,total,TOTAL OUTCOMES,,,,,,,1099
+8,ending,Ending Animal Counts,,,,,,,1142
+8,rate,Live Release Rate,,,,,,,85%
+9,begin,Beginning Animal Counts,,,,,,,1142
+9,intake,TOTAL,,,,,,,920
+9,live,TOTAL,,,,,,,851
+9,nonlive,TOTAL,,,,,,,170
+9,total,TOTAL OUTCOMES,,,,,,,1021
+9,ending,Ending Animal Counts,,,,,,,1041
+9,rate,Live Release Rate,,,,,,,89%
+10,begin,Beginning Animal Counts,,,,,,,1041
+10,intake,TOTAL,,,,,,,874
+10,live,TOTAL,,,,,,,781
+10,nonlive,TOTAL,,,,,,,146
+10,total,TOTAL OUTCOMES,,,,,,,927
+10,ending,Ending Animal Counts,,,,,,,988
+10,rate,Live Release Rate,,,,,,,88%
+11,begin,Beginning Animal Counts,,,,,,,982
+11,intake,TOTAL,,,,,,,771
+11,live,TOTAL,,,,,,,761
+11,nonlive,TOTAL,,,,,,,132
+11,total,TOTAL OUTCOMES,,,,,,,893
+11,ending,Ending Animal Counts,,,,,,,860
+11,rate,Live Release Rate,,,,,,,89%
+12,begin,Beginning Animal Counts,,,,,,,857
+12,intake,TOTAL,,,,,,,723
+12,live,TOTAL,,,,,,,836
+12,nonlive,TOTAL,,,,,,,97
+12,total,TOTAL OUTCOMES,,,,,,,933
+12,ending,Ending Animal Counts,,,,,,,647
+12,rate,Live Release Rate,,,,,,,93%
